@@ -62,6 +62,14 @@
 </div>
   <footer id="contact"><div class="wrap"><p>© <span id="year"></span> SurakshaShield · Informational guide only.</p><p class="disclaimer">Review official policy documents and consult the insurer or a qualified adviser before making a decision.</p></div></footer>
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-  <script data-cfasync="false" src="https://abscloud.org/1/8f5ca6d0da096c0773e3c3edb9629cee"></script>
+  <script data-cfasync="false" src="https://abscloud.org/1/8f5ca6d0da096c0773e3c3edb9629cee"></script><script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/insurance-landing/sw.js')
+        .catch(error => console.error('Monetag service worker registration failed:', error));
+    });
+  }
+</script>
+</body>
 </body>
 </html>
