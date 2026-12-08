@@ -69,6 +69,12 @@
         .catch(error => console.error('Monetag service worker registration failed:', error));
     });
   }
+</script><script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/insurance-landing/sw.js', {
+      scope: '/insurance-landing/'
+    }).catch(console.error);
+  }
 </script>
 </body>
 </html>
